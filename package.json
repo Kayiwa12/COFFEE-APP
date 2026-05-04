@@ -1,0 +1,33 @@
+{
+  "name": "yolo-model",
+  "version": "1.0.0",
+  "description": "This project introduces a hybrid deep learning model using YOLOv8 and SUNet to detect and classify diseases on coffee leaves. The model is trained to identify common coffee plant diseases, including Brown Eye, Leaf Rust, Leaf Miner, and Red Spider Mite, enabling real-time detection with high accuracy. YOLOv8’s advanced object detection capabilities allow for fast and accurate classification, making it suitable for on-field deployment through mobile devices or drones.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akhil1409906/YOLOv8-Based-SUNet-Real-Time-Coffee-Leaf-Disease-Detection-Using-a-Hybrid-Deep-Learning-Model.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Akhil1409906/YOLOv8-Based-SUNet-Real-Time-Coffee-Leaf-Disease-Detection-Using-a-Hybrid-Deep-Learning-Model/issues"
+  },
+  "homepage": "https://github.com/Akhil1409906/YOLOv8-Based-SUNet-Real-Time-Coffee-Leaf-Disease-Detection-Using-a-Hybrid-Deep-Learning-Model#readme",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "node-fetch": "^2.7.0",
+    "openai": "^6.15.0"
+  },
+  "devDependencies": {
+    "react-native-dotenv": "^3.4.11"
+  }
+}

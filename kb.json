@@ -1,0 +1,197 @@
+[
+  { "id": "greet_hello", "triggers": ["hi","hello","hey","good morning","good afternoon","good evening"], "answer_variants": ["Hello — welcome to Coffee Help. Ask me about cultivation, pests, processing, roasting, brewing, or storage and I’ll give practical steps.", "Hi there. I can help with coffee cultivation, nursery practices, pests, processing, roasting, and brewing. What would you like to know?"], "tags": ["general","greeting"] },
+
+  { "id": "site_selection", "triggers": ["site selection","where to plant","best site","planting site"], "answer_variants": ["Choose well-drained slopes with good airflow and protection from strong winds; avoid frost pockets and waterlogged soils.", "Site checklist: elevation and climate suited to your variety, good drainage, access to water, and proximity to roads/markets for logistics."], "tags": ["cultivation","planning"] },
+
+  { "id": "climate_elevation", "triggers": ["elevation","altitude","climate","temperature"], "answer_variants": ["Arabica prefers 1000–2200 m depending on region; higher elevations often give better cup acidity and complexity.", "Match variety to elevation and temperature: Arabica for higher, cooler sites; Robusta for lower, warmer areas. Consider local microclimate."] , "tags": ["cultivation","variety"] },
+
+  { "id": "variety_selection", "triggers": ["variety","cultivar","which variety","choose variety"], "answer_variants": ["Select varieties based on altitude, disease resistance, and market goals (specialty vs bulk). Test small plots before scaling.", "Variety tips: prioritize local adapted varieties and disease-resistant lines; request trial samples and cup them before large purchases."], "tags": ["cultivation","variety"] },
+
+  { "id": "soil_requirements", "triggers": ["soil","soil type","soil requirements","soil ph"], "answer_variants": ["Coffee prefers deep, well-drained loamy soils with pH 5.5–6.5. Avoid compacted or waterlogged soils.", "Soil checklist: good structure, organic matter, pH near neutral to slightly acidic; amend with lime if pH is too low after testing."], "tags": ["soil","cultivation"] },
+
+  { "id": "soil_testing", "triggers": ["soil test","soil testing","how to test soil"], "answer_variants": ["Do a soil test before planting and every 2–3 years. Use results to tailor NPK and micronutrient applications.", "Collect composite samples from representative spots, send to a lab, and use the report to plan fertilizer and lime applications."], "tags": ["soil","management"] },
+
+  { "id": "land_preparation", "triggers": ["land preparation","prepare land","clear land"], "answer_variants": ["Clear invasive weeds, maintain soil cover where possible, and prepare planting holes with organic matter to improve establishment.", "Land prep steps: remove large stumps, contour for erosion control, dig planting holes and mix topsoil with compost for each hole."] , "tags": ["cultivation","preparation"] },
+
+  { "id": "nursery_practices", "triggers": ["nursery","seedlings","nursery management","raise seedlings"], "answer_variants": ["Use disease-free seed, provide shade and good drainage, and harden seedlings before transplanting to the field.", "Nursery checklist: clean beds, regular watering, shade control, and gradual exposure to sun (hardening) before transplanting."] , "tags": ["nursery","propagation"] },
+
+  { "id": "propagation_methods", "triggers": ["propagation","seed propagation","vegetative propagation","cuttings"], "answer_variants": ["Common methods: seed propagation for many Arabica varieties; vegetative propagation (cuttings/grafting) for clones and hybrids.", "Propagation note: seeds should be fresh and handled carefully; vegetative methods preserve parent traits but require skilled nursery management."] , "tags": ["propagation"] },
+
+  { "id": "planting_spacing", "triggers": ["planting spacing","spacing","plant distance","how far apart"], "answer_variants": ["Typical Arabica spacing: 2.0–3.0 m between rows and 0.8–1.5 m between plants; adjust for terrain and management intensity.", "Spacing tradeoffs: closer spacing increases early yield but raises disease pressure and management needs; wider spacing improves airflow and reduces competition."] , "tags": ["planting","spacing"] },
+
+  { "id": "planting_depth", "triggers": ["planting depth","how deep plant"], "answer_variants": ["Plant seedlings at the same depth as in the nursery; avoid burying the stem too deep to prevent rot.", "Planting tip: firm soil around roots, water after planting, and mulch to conserve moisture and suppress weeds."] , "tags": ["planting"] },
+
+  { "id": "shade_management", "triggers": ["shade","shade trees","shade management"], "answer_variants": ["Use shade trees to moderate temperature, protect from sun scorch, and improve biodiversity; manage density to balance yield and disease risk.", "Shade guidance: plant nitrogen-fixing shade species, prune shade trees to allow airflow, and monitor for pests that prefer dense shade."] , "tags": ["agroforestry","cultivation"] },
+
+  { "id": "weed_control", "triggers": ["weeds","weed control","weed management"], "answer_variants": ["Use mulches, cover crops, and targeted manual weeding to control weeds; avoid excessive herbicide use near seedlings.", "Weed control plan: maintain a weed-free zone around young plants, use mulches to suppress regrowth, and rotate mechanical weeding with manual removal."] , "tags": ["weed control"] },
+
+  { "id": "soil_conservation", "triggers": ["erosion","terrace","contour","soil conservation"], "answer_variants": ["On slopes, use contour planting, terraces, and grass strips to reduce erosion and retain moisture.", "Soil conservation steps: build contours or terraces, plant cover crops, and maintain ground cover to prevent runoff and nutrient loss."] , "tags": ["soil","conservation"] },
+
+  { "id": "mulching_compost", "triggers": ["mulch","compost","organic matter"], "answer_variants": ["Apply organic mulch to conserve moisture, suppress weeds, and add organic matter as it decomposes.", "Compost tip: apply well-rotted compost in planting holes and as a top dressing to improve soil structure and microbial life."] , "tags": ["soil","organic"] },
+
+  { "id": "fertilizer_program", "triggers": ["fertilizer program","fertilizer schedule","apply fertilizer"], "answer_variants": ["Base fertilizer on soil test. Typical approach: split N applications across the season and apply P and K according to soil needs.", "Fertilizer plan: start with a baseline soil test, apply starter fertilizer at planting, then split N applications during vegetative and fruiting stages."] , "tags": ["nutrition","fertilizer"] },
+
+  { "id": "micronutrients", "triggers": ["micronutrients","zinc","boron","manganese","iron"], "answer_variants": ["Deficiencies show as leaf discoloration or poor growth. Use foliar sprays or soil amendments guided by leaf/soil tests.", "Micronutrient tip: correct deficiencies with targeted foliar sprays and soil amendments; always base treatment on test results."] , "tags": ["nutrition"] },
+
+  { "id": "leaf_analysis", "triggers": ["leaf analysis","leaf test","tissue test"], "answer_variants": ["Leaf analysis helps fine-tune nutrition. Sample mature leaves from representative plants and send to a lab for interpretation.", "Tissue testing: collect the same leaf position across plants, avoid stressed plants, and compare results to local reference ranges."] , "tags": ["nutrition","testing"] },
+
+  { "id": "irrigation_design", "triggers": ["irrigation design","drip irrigation","irrigation system"], "answer_variants": ["Drip irrigation is efficient for coffee: delivers water to the root zone, reduces disease risk from wet foliage, and saves water.", "Irrigation design tip: size the system for peak demand, use filters and pressure regulators, and schedule irrigation for critical stages like flowering and berry fill."] , "tags": ["irrigation"] },
+
+  { "id": "water_management", "triggers": ["water management","drought","watering schedule"], "answer_variants": ["Maintain consistent soil moisture; avoid waterlogging. During drought, prioritize irrigation for flowering and fruit set.", "Water management: monitor soil moisture, use mulches to conserve water, and irrigate in the early morning or late afternoon to reduce evaporation."] , "tags": ["irrigation"] },
+
+  { "id": "pruning_techniques", "triggers": ["pruning techniques","how to prune","pruning methods"], "answer_variants": ["Techniques: formative pruning to shape young trees; maintenance pruning to remove dead wood and open canopy; rejuvenation pruning for old trees.", "Pruning steps: remove crossing branches, thin the canopy for light and airflow, and cut back unproductive wood to encourage new shoots."] , "tags": ["pruning"] },
+
+  { "id": "rejuvenation_pruning", "triggers": ["rejuvenation","renewal pruning","rejuvenate"], "answer_variants": ["Rejuvenation: cut back to 1–2 main stems or coppice in phases to avoid total yield loss; allow regrowth and manage for 1–2 seasons.", "Rejuvenation plan: stagger heavy cuts across blocks, provide extra nutrition and water during recovery, and monitor for pests on new shoots."] , "tags": ["pruning"] },
+
+  { "id": "training_systems", "triggers": ["training system","bush system","hedgerow","stump"], "answer_variants": ["Choose a training system that fits labor and mechanization: single-stem stumps, multi-stem bushes, or hedgerows for mechanical access.", "Training note: stumping and hedgerow systems affect pruning frequency and harvest methods—pick one that matches your labor and processing plan."] , "tags": ["pruning","systems"] },
+
+  { "id": "pest_monitoring", "triggers": ["monitor pests","scouting","monitoring"], "answer_variants": ["Regular scouting is essential: inspect leaves, flowers, and cherries weekly during high-risk seasons and record findings.", "Monitoring tip: use simple traps and record counts, map hotspots, and act early when thresholds are exceeded."] , "tags": ["pest","ipm"] },
+
+  { "id": "integrated_pest_management", "triggers": ["ipm","integrated pest management","pest control"], "answer_variants": ["IPM combines cultural, biological, and chemical controls: sanitation, resistant varieties, beneficial insects, and targeted sprays when needed.", "IPM steps: monitor, set thresholds, use cultural controls first, deploy biologicals, and apply chemicals only when necessary and according to label."] , "tags": ["pest","ipm"] },
+
+  { "id": "common_pests", "triggers": ["pests","insects","coffee pests","borer","leaf miner","mealybug"], "answer_variants": ["Common pests include coffee berry borer, leaf miners, mealybugs, and scale. Manage with sanitation, traps, and biological controls where possible.", "Pest triage: identify the pest, use targeted cultural controls, and consult local IPM guides for biological or chemical options."] , "tags": ["pest"] },
+
+  { "id": "disease_monitoring", "triggers": ["disease monitoring","monitor disease","diseases"], "answer_variants": ["Monitor for leaf rust, coffee berry disease, and fungal leaf spots. Record incidence and severity to guide interventions.", "Disease monitoring tip: inspect lower and upper canopy, note weather conditions that favor disease, and time fungicide applications to protect new growth."] , "tags": ["disease"] },
+
+  { "id": "leaf_rust_management", "triggers": ["leaf rust","hemileia","rust management"], "answer_variants": ["Manage leaf rust by pruning for airflow, removing heavily infected material, using resistant varieties, and applying fungicides per local guidance.", "Leaf rust steps: sanitation, canopy management, and consult extension for approved fungicides and timing; consider resistant cultivars for long-term control."] , "tags": ["disease"] },
+
+  { "id": "coffee_berry_disease", "triggers": ["coffee berry disease","cbd","colletotrichum"], "answer_variants": ["CBD causes dark lesions on cherries. Manage with sanitation, timely harvesting, and fungicide programs recommended by local authorities.", "CBD control: remove infected berries, avoid prolonged wetness, and follow local spray schedules for protection during susceptible stages."] , "tags": ["disease"] },
+
+  { "id": "postharvest_hygiene", "triggers": ["postharvest hygiene","sanitation","cleaning"], "answer_variants": ["Keep processing areas clean, use clean water, and avoid cross-contamination between lots to protect quality.", "Hygiene tip: clean pulpers, fermentation tanks, and drying beds daily; segregate defective lots to prevent off-flavors."] , "tags": ["postharvest"] },
+
+  { "id": "harvest_practices", "triggers": ["harvest practices","picking","selective picking"], "answer_variants": ["For quality, pick selectively ripe cherries. Train pickers to identify ripe color and firmness and sort during harvest.", "Harvest tip: selective picking improves cup quality; for bulk harvests, consider staged picking or mechanical options if available."] , "tags": ["harvest"] },
+
+  { "id": "processing_methods", "triggers": ["processing","washed","natural","honey","pulped natural"], "answer_variants": ["Common methods: washed (pulped and fermented), natural (dry whole cherry), and honey/pulped natural (partial mucilage removal). Each affects flavor differently.", "Processing note: choose method based on desired cup profile and local drying capacity; control fermentation and drying to avoid defects."] , "tags": ["processing"] },
+
+  { "id": "fermentation_control", "triggers": ["fermentation","fermenting","yeast"], "answer_variants": ["Control fermentation by monitoring time and temperature; over-fermentation causes off-flavors. Use clean equipment and consider inoculants for consistency.", "Fermentation tip: shorter, controlled fermentations reduce risk; document times and temperatures and cup samples to refine process."] , "tags": ["processing"] },
+
+  { "id": "drying_methods", "triggers": ["drying","sun drying","mechanical dryer","raised beds"], "answer_variants": ["Dry on raised beds or patios with frequent turning; use mechanical dryers in rainy seasons to reach ~11–12% moisture safely.", "Drying guidance: avoid uneven drying, protect from rain, and measure moisture to avoid mold or overdrying."] , "tags": ["drying"] },
+
+  { "id": "moisture_target", "triggers": ["moisture","moisture content","target moisture"], "answer_variants": ["Target 11–12% moisture for green bean storage. Use a moisture meter and dry slowly to avoid case hardening.", "Moisture tip: sample multiple points in the lot and dry until stable moisture is reached before storage."] , "tags": ["drying","storage"] },
+
+  { "id": "sorting_and_grading", "triggers": ["sorting","grading","defects","screening"], "answer_variants": ["Sort to remove underripe, overripe, and defective beans. Grading by size and defects improves marketability and cup consistency.", "Sorting tip: use flotation, hand sorting, and sieves to separate defects and size fractions before storage or sale."] , "tags": ["quality","postharvest"] },
+
+  { "id": "storage_best_practices", "triggers": ["storage","store green beans","warehouse"], "answer_variants": ["Store green beans in cool, dry, dark conditions in airtight containers; avoid strong odors and rotate stock (FIFO).", "Storage checklist: control humidity and temperature, use clean containers, and inspect periodically for pests or mold."] , "tags": ["storage"] },
+
+  { "id": "pest_control_storage", "triggers": ["storage pests","bean weevil","warehouse pests"], "answer_variants": ["Prevent storage pests with clean storage, sealed containers, and regular inspection. If infestation occurs, segregate and treat per local guidance.", "Storage pest tip: maintain low moisture, use airtight containers, and consider safe fumigation only with expert guidance."] , "tags": ["storage","pest"] },
+
+  { "id": "quality_control", "triggers": ["quality control","qc","cup quality","cupping"], "answer_variants": ["Implement QC by cupping regularly, keeping roast logs, and tracking lot performance to identify issues early.", "QC steps: sample lots, cup under consistent conditions, record scores, and trace defects back to field or processing steps."] , "tags": ["quality"] },
+
+  { "id": "roast_recording", "triggers": ["roast log","roast profile","record roast"], "answer_variants": ["Record start temp, time to first crack, development time, and cooling. Small changes affect cup—keep detailed logs.", "Roast tip: cup roast samples and adjust profiles gradually; keep records for repeatability."] , "tags": ["roasting"] },
+
+  { "id": "sustainability_practices", "triggers": ["sustainability","shade trees","agroforestry","soil health"], "answer_variants": ["Adopt shade trees, cover crops, and composting to build soil health and biodiversity while reducing input needs.", "Sustainability note: integrate soil-building practices and diversify income with shade crops to improve resilience."] , "tags": ["sustainability"] },
+
+  { "id": "composting", "triggers": ["compost","make compost","organic fertilizer"], "answer_variants": ["Compost improves soil structure and nutrient cycling. Use a mix of green and brown materials and maintain moisture and aeration.", "Compost tip: turn piles regularly, monitor temperature, and cure compost before field application to avoid phytotoxicity."] , "tags": ["organic","soil"] },
+
+  { "id": "intercropping", "triggers": ["intercropping","cover crop","intercrop"], "answer_variants": ["Intercrop with legumes or shade trees to fix nitrogen and diversify income; avoid crops that compete heavily for water or light.", "Intercropping guidance: choose complementary species, manage competition, and use cover crops to protect soil between rows."] , "tags": ["agroforestry"] },
+
+  { "id": "replanting_and_renovation", "triggers": ["replanting","renovation","replant"], "answer_variants": ["Plan replanting in blocks to maintain production; use improved varieties and prepare soil with compost and starter fertilizer.", "Renovation tip: stagger replanting to avoid total yield loss, and provide extra care to young plants during establishment."] , "tags": ["replanting"] },
+
+  { "id": "labor_management", "triggers": ["labor","workers","harvesters","training"], "answer_variants": ["Train workers on selective picking, sanitation, and safety. Good training improves quality and reduces waste.", "Labor tip: incentivize quality picking, keep clear instructions, and rotate tasks to maintain morale and efficiency."] , "tags": ["operations"] },
+
+  { "id": "record_keeping", "triggers": ["records","record keeping","logbook"], "answer_variants": ["Keep records of inputs, harvest dates, yields, and processing parameters to trace quality and costs.", "Record-keeping tip: use simple spreadsheets or logbooks to track costs, yields, and QC results for better decisions."] , "tags": ["operations"] },
+
+  { "id": "certification_preparation", "triggers": ["certification","organic","fair trade","certify"], "answer_variants": ["Prepare for certification by documenting practices, avoiding prohibited inputs, and maintaining traceability from field to bag.", "Certification tip: start record-keeping early, segregate certified lots, and follow the standard's checklist for inputs and practices."] , "tags": ["business"] },
+
+  { "id": "market_and_pricing", "triggers": ["market","pricing","sell coffee","buyers"], "answer_variants": ["Differentiate by quality and traceability to access premium markets; document costs to negotiate fair prices.", "Market tip: cup samples for buyers, highlight traceability and quality, and consider direct trade or cooperatives for better margins."] , "tags": ["business"] },
+
+  { "id": "common_questions", "triggers": ["how","what","why","where","when"], "answer_variants": ["Ask a specific coffee cultivation or processing question (pruning, pests, roasting, brewing) and I’ll give concise practical steps.", "Be specific: include crop stage, symptoms, and local climate for tailored advice; I’ll provide immediate steps and longer-term recommendations."] , "tags": ["general"] },
+
+  { "id": "diagnose_symptom", "triggers": ["leaf spots","yellow leaves","wilting","stunted","brown tips"], "answer_variants": ["Describe the symptom, crop stage, and recent weather. Quick triage: check for pests, nutrient deficiency, or water stress and take photos for extension.", "Triage steps: inspect roots and soil moisture, look for insect signs, and compare leaf patterns to nutrient deficiency charts; send photos for more help."] , "tags": ["diagnosis"] },
+
+  { "id": "emergency_steps", "triggers": ["urgent","emergency","sudden dieback","sudden wilting"], "answer_variants": ["Immediate: isolate affected area, remove heavily affected plants, improve airflow, and avoid moving tools between blocks without cleaning.", "Emergency triage: stop irrigation if waterlogging, remove infected material, and contact local extension for rapid diagnosis and treatment options."] , "tags": ["emergency"] },
+
+  { "id": "extension_contact", "triggers": ["extension","expert","consult","local expert"], "answer_variants": ["Contact local agricultural extension with photos, crop stage, and recent inputs for region-specific advice.", "Extension tip: provide clear photos, dates, and recent weather to get the most useful guidance from local experts."] , "tags": ["support"] },
+
+  { "id": "faq_pruning_examples", "triggers": ["example prune","pruning example","how to cut branches"], "answer_variants": ["Example: remove crossing branches at the collar, cut back unproductive older stems to a healthy bud, and thin canopy to allow light penetration.", "Pruning example: for a 3-year-old tree, remove dead wood, shorten overly long branches, and keep 3–5 main stems for structure."] , "tags": ["pruning","examples"] },
+
+  { "id": "faq_fertilizer_rates", "triggers": ["fertilizer rate","how much fertilizer","apply kg per ha"], "answer_variants": ["Rates depend on soil test and yield targets. Use soil and leaf analysis to set NPK rates; start conservatively and adjust based on response.", "Fertilizer guidance: avoid blanket rates—base applications on tests and local recommendations; split N applications to match crop demand."] , "tags": ["fertilizer"] },
+
+  { "id": "faq_irrigation_frequency", "triggers": ["irrigation frequency","how often water","watering frequency"], "answer_variants": ["Frequency depends on soil type and climate; sandy soils need more frequent irrigation than loamy soils. Monitor soil moisture rather than fixed schedules.", "Irrigation tip: check soil moisture at root depth; water when the topsoil begins to dry and increase frequency during flowering and berry fill."] , "tags": ["irrigation"] },
+
+  { "id": "faq_replanting_tips", "triggers": ["replanting tips","how to replant","replanting"], "answer_variants": ["Prepare planting holes with compost, use healthy seedlings, and protect young plants from sun and pests during establishment.", "Replanting steps: stagger replanting, provide starter fertilizer, mulch, and monitor for pests and water stress during the first year."] , "tags": ["replanting"] },
+
+  { "id": "faq_shade_species", "triggers": ["shade species","which shade trees","shade tree"], "answer_variants": ["Choose nitrogen-fixing and deep-rooted shade species that do not compete excessively for water, such as Inga or Albizia in many regions.", "Shade selection: prefer species that provide mulch, fix nitrogen, and have manageable canopy architecture for pruning."] , "tags": ["agroforestry"] },
+
+  { "id": "faq_compost_application", "triggers": ["how much compost","apply compost","compost rate"], "answer_variants": ["Apply well-rotted compost as a top dressing or in planting holes; typical rates vary by soil fertility—use soil tests to guide amounts.", "Compost tip: apply 5–10 kg per planting hole at transplanting and top-dress annually based on soil organic matter trends."] , "tags": ["organic"] },
+
+  { "id": "faq_pest_thresholds", "triggers": ["threshold","pest threshold","when to spray"], "answer_variants": ["Thresholds vary by pest and region. Use local IPM guides; act when monitoring shows counts above recommended thresholds to avoid unnecessary sprays.", "Pest action tip: set thresholds based on economic injury levels and use targeted controls when exceeded. Consult local extension for exact numbers."] , "tags": ["pest","ipm"] },
+
+  { "id": "faq_postharvest_defects", "triggers": ["black beans","moldy","sour taste","off flavor"], "answer_variants": ["Off-flavors often come from poor drying, fermentation, or storage. Isolate affected lots, re-dry if possible, and avoid blending with clean lots.", "Defect triage: cup suspect lots, segregate, and if salvageable, reprocess or re-dry; otherwise discard to protect overall quality."] , "tags": ["postharvest","quality"] },
+
+  { "id": "faq_smallholder_advice", "triggers": ["smallholder","small farm","smallholder tips"], "answer_variants": ["Focus on good nursery practices, selective harvesting, basic sanitation, and record-keeping to improve quality and income.", "Smallholder tip: start with manageable plots, keep good records, and prioritize practices that improve cup quality and reduce losses."] , "tags": ["operations","smallholder"] },
+
+  { "id": "faq_coffee_business_start", "triggers": ["start coffee business","how to start","coffee business"], "answer_variants": ["Start by understanding local markets, costs, and quality requirements. Begin with small lots and build relationships with buyers.", "Business startup tip: document costs, test market channels, and focus on consistent quality to build reputation."] , "tags": ["business"] },
+
+  { "id": "kb_expand_instruction", "triggers": ["add more","expand kb","more entries","update kb"], "answer_variants": ["You can expand the KB by adding entries with id, triggers, and answer_variants. Use /reload-kb to apply changes.", "To add topics, include clear triggers and multiple answer_variants for varied responses; then call the reload endpoint to update the server."] , "tags": ["admin"] },
+
+  {
+    "id": "leaf_rust_diagnose",
+    "triggers": ["leaf rust","hemileia","rust symptoms","orange spots","rust on leaves","rust diagnosis"],
+    "answer_variants": [
+      "Leaf rust typically shows orange-yellow powdery pustules on the underside of leaves, often starting on older leaves and causing defoliation in severe cases. Check both leaf surfaces, note pattern (lower canopy first) and recent wet weather; take clear close-up photos of upper and lower leaf surfaces for confirmation.",
+      "Triage: inspect lower canopy for orange pustules, rub the spot gently (spores may smear), compare with nutrient deficiency charts (rust has pustules, deficiencies do not). If uncertain, send photos and location details for extension diagnosis."
+    ],
+    "tags": ["diagnosis","disease"]
+  },
+
+  {
+    "id": "leaf_rust_prevent",
+    "triggers": ["prevent leaf rust","rust prevention","how to prevent rust","prevent coffee rust"],
+    "answer_variants": [
+      "Prevention: improve airflow by pruning and thinning canopy, avoid dense shade, remove heavily infected material, maintain balanced nutrition based on soil/leaf tests, and use resistant varieties where available. Good drainage and avoiding prolonged leaf wetness reduce infection risk.",
+      "Cultural checklist: prune for light and airflow; remove and burn or bury heavily infected leaves; maintain balanced nutrition; rotate blocks and avoid planting susceptible varieties in high-risk zones."
+    ],
+    "tags": ["prevention","management"]
+  },
+
+  {
+    "id": "leaf_rust_treatment",
+    "triggers": ["treat leaf rust","manage leaf rust","control rust","fungicide for rust","how to treat rust"],
+    "answer_variants": [
+      "Treatment steps: remove heavily infected leaves, improve canopy airflow, and apply approved fungicides following label rates and local guidance. Copper-based protectants and systemic fungicides can be effective; time sprays to protect new flushes and repeat per product interval.",
+      "Integrated approach: combine sanitation, canopy management, resistant varieties, and targeted fungicide applications. Monitor weather and scout weekly during wet seasons to apply protectant sprays before major infection events."
+    ],
+    "tags": ["treatment","disease"]
+  },
+
+  {
+    "id": "leaf_rust_resources",
+    "triggers": ["leaf rust video","coffee rust video","learn about leaf rust","rust resources"],
+    "answer_variants": [
+      "Practical video: watch a step-by-step guide on managing coffee leaf rust here — https://www.youtube.com/watch?v=Fhjnu7Y97Kk — it covers identification, sanitation and practical on-farm steps for smallholders and larger farms.",
+      "Further reading: consult regional extension portals and technical pages for detailed protocols, approved products, and local recommendations."
+    ],
+    "tags": ["resources","media"]
+  },
+
+  {
+    "id": "leaf_rust_fungicides",
+    "triggers": ["best fungicide for rust","recommended fungicide","fungicide rust","spray for rust"],
+    "answer_variants": [
+      "Fungicide selection depends on local registration and resistance management. Common options include copper-based protectants for early protection and systemic fungicides for curative action. Always follow label rates, rotate modes of action, and consult local extension for approved products.",
+      "Application tips: apply protectant sprays before prolonged wet periods, target new flushes, ensure good coverage of the underside of leaves, and observe pre-harvest intervals. Combine chemical control with cultural measures to reduce reliance on sprays."
+    ],
+    "tags": ["treatment","chemical"]
+  },
+
+  {
+    "id": "leaf_rust_resistant_varieties",
+    "triggers": ["resistant varieties","rust resistant","varieties resistant to rust","which varieties resist rust"],
+    "answer_variants": [
+      "Where available, plant varieties with partial or full resistance to leaf rust. Resistance reduces disease pressure but does not replace good management. Check local nurseries and extension services for recommended resistant lines adapted to your altitude and market goals.",
+      "Variety note: resistance can break down over time; combine resistant varieties with good agronomy and monitoring to maintain effectiveness."
+    ],
+    "tags": ["variety","prevention"]
+  },
+
+  {
+    "id": "leaf_rust_monitoring",
+    "triggers": ["monitor rust","rust scouting","how to scout rust","scouting rust"],
+    "answer_variants": [
+      "Scouting: inspect representative plants across the block weekly during the rainy season, record incidence and severity, and map hotspots. Early detection allows targeted removal and timely sprays.",
+      "Record-keeping: note date, weather, percent leaves affected, and location. Use this data to time interventions and evaluate whether cultural or chemical measures are reducing disease."
+    ],
+    "tags": ["monitoring","disease"]
+  }
+]

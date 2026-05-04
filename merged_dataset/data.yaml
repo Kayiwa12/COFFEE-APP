@@ -1,0 +1,10 @@
+﻿train: "C:/Users/LENOVO/Desktop/Coffee/YOLO model/merged_dataset/images/train"
+val:   "C:/Users/LENOVO/Desktop/Coffee/YOLO model/merged_dataset/images/val"
+
+nc: 4
+names:
+  0: leaf_rust
+  1: leaf_miner
+  2: class2
+  3: healthy
+

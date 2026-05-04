@@ -168,7 +168,7 @@ app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
 app.config['RESULTS_FOLDER'] = RESULTS_FOLDER
 
 # Load the YOLO model
-model = YOLO('D:/AKHIL/AKHIL/YOLO(major_projects)/coffe_leaf_disease/best.pt')  # Path to your trained YOLO weights
+model = YOLO(model = YOLO('best.pt'))  # Path to your trained YOLO weights
 
 app.secret_key = 'supersecretkey'
 

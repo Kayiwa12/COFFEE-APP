@@ -1,0 +1,80 @@
+[2025-12-31T19:12:00.112Z] STATUS:410
+{"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}
+
+[2025-12-31T19:12:00.114Z] ERROR: Error: HF error 410: {"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}
+    at callHuggingFace (C:\Users\LENOVO\Desktop\Coffee\YOLO model\server.js:62:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\LENOVO\Desktop\Coffee\YOLO model\server.js:106:16
+
+[2025-12-31T19:21:37.332Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:21:37.335Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:25:07.982Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:25:07.984Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:25:27.215Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:25:27.218Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:25:39.029Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:25:39.031Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:27:22.631Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:27:22.635Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:27:51.390Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:27:51.392Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:28:15.128Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:28:15.139Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:29:18.431Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:29:18.433Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:38:22.344Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:38:22.348Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:38:42.736Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:38:42.739Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:38:59.036Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:38:59.038Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:39:52.314Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:39:52.316Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:40:19.832Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:40:19.834Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:41:19.547Z] URL:https://router.huggingface.co/models/facebook/opt-125m STATUS:404
+Not Found
+
+[2025-12-31T19:41:19.550Z] HF_CALL_ERROR: 404
+
+[2025-12-31T19:42:26.207Z] HF_CALL_ERROR: request to https://router.huggingface.co/models/facebook/opt-125m failed, reason: getaddrinfo ENOTFOUND router.huggingface.co
+
